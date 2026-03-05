@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Regina Chávez Tamayo</title>
+  <meta name="description" content="Landing page profesional de Regina Chávez Tamayo." />
+
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#inicio">Regina Chávez Tamayo</a>
+        <div class="nav-links">
+          <a href="#experiencia">Experiencia</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" class="container">
+    <h1>Desarrolladora web</h1>
+    <p class="subtitle">
+      Soy <strong>Regina Chávez Tamayo</strong>. Trabajo en la <strong>Coordinación de Política Digital</strong>,
+      desarrollando y manteniendo módulos web para procesos internos.
+    </p>
+
+    <div class="cta">
+      <a class="btn primary" href="#contacto">Contactarme</a>
+      <a class="btn" href="#experiencia">Ver experiencia</a>
+    </div>
+
+    <div class="meta">
+      <span>Chihuahua, Chih.</span>
+      <span>•</span>
+      <a href="mailto:reginachaveztamayo@gmail.com">reginachaveztamayo@gmail.com</a>
+      <span>•</span>
+      <a href="tel:+526145036731">614-503-67-31</a>
+    </div>
+
+    <section>
+    <h2>Mensaje</h2>
+    <div class="message">
+        <p>
+        Me gusta construir soluciones que realmente se usen: interfaces claras, flujos consistentes y datos bien estructurados.
+        En mi trabajo diario en CPD desarrollo y mantengo módulos web para procesos internos, cuidando que el sistema sea
+        fácil de operar y sencillo de mejorar con el tiempo.
+        </p>
+    </div>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+      <div class="timeline">
+
+        <article class="card">
+          <div class="item-head">
+            <h3>Coordinación de Política Digital — Desarrolladora</h3>
+            <p class="date">Feb 2025 – Actualidad</p>
+          </div>
+          <ul>
+            <li>Desarrollo y mantenimiento de módulos web administrativos.</li>
+            <li>Implementación de formularios y validaciones.</li>
+            <li>Soporte a incidencias y ajustes controlados.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="item-head">
+            <h3>CPD — Estadías profesionales</h3>
+            <p class="date">Ago 2024 – Dic 2024</p>
+          </div>
+          <ul>
+            <li>Módulo web para control de vehículos oficiales.</li>
+            <li>Diseño de base de datos y lógica de negocio.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+            <div class="item-head">
+                <h3>UTCH — Auxiliar de archivo</h3>
+                <p class="date">Ago 2023 – Abr 2024</p>
+            </div>
+            <ul>
+                <li>Administración y organización de información en hojas de cálculo.</li>
+                <li>Apoyo en elaboración de reportes y control documental.</li>
+                <li>Gestión de expedientes para áreas administrativas, rectoría y finanzas.</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <div class="item-head">
+                <h3>Museo Semilla — Maestra y asistente STEAMS</h3>
+                <p class="date">Feb 2022 – Mar 2023</p>
+            </div>
+            <ul>
+                <li>Impartición de clases de tecnología e idiomas a niños.</li>
+                <li>Planeación de actividades educativas y coordinación de materiales.</li>
+                <li>Diseño 3D y construcción de robots para proyectos STEAMS.</li>
+            </ul>
+        </article>
+
+</div>
+</section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Técnicas</h3>
+          <div class="chips">
+            <span class="chip">C#</span>
+            <span class="chip">.NET</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">MySQL</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Herramientas</h3>
+          <div class="chips">
+            <span class="chip">Visual Studio</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">MySQL Workbench</span>
+            <span class="chip">MySQL Server</span>
+            <span class="chip">GitHub</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Idiomas</h3>
+          <p style="margin:0; color: var(--muted);">Inglés — C1 TOEFL</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="card">
+        <form id="contactForm">
+          <div class="row">
+            <label>Nombre
+              <input required name="name" type="text" />
+            </label>
+            <label>Correo
+              <input required name="email" type="email" />
+            </label>
+          </div>
+
+          <label>Asunto
+            <input required name="subject" type="text" />
+          </label>
+
+          <label>Mensaje
+            <textarea required name="message" rows="5"></textarea>
+          </label>
+
+          <button class="btn primary" type="submit">Enviar mensaje</button>
+          <p id="formStatus" class="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
